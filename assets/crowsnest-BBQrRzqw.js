@@ -1,0 +1,1 @@
+var e={perform(e){Math.cos((e.aim-e.facing)*2*Math.PI)<0&&(e.facing+=.5)}};export{e as default};

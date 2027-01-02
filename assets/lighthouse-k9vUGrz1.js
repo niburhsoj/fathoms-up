@@ -1,0 +1,1 @@
+import{t}from"./_vigilBuildings-DjYioVNS.js";var e={...t,attend(t,e,n){if(t.light<1)return;let r=(t.facing-t.seed-t.acting/(t.act===`work`?2:4))*Math.PI*2,i=Math.cos(r),a=Math.sin(r);n.field.light(t.x+3.4*i,t.z+3.4*a,2.9,.56,r,.57,.73,.89)}};export{e as default};

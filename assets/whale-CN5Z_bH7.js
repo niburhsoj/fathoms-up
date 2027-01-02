@@ -1,0 +1,1 @@
+var e=({x:e,y:t,width:n,height:r})=>({left:e,top:t,right:e+n,bottom:t+r});function t(e,t,n){let r=e.width/2,i=e.height/2,a=Math.abs(t-e.x-r),o=Math.abs(n-e.y-i);return e.shape===`oval`?(Math.sqrt(a/r*(a/r)+o/i*(o/i))-1)*Math.min(r,i):Math.max(a-r,o-i)}var n=new URL(`whale-BszSQEj_.webp`,import.meta.url).href;export{e as n,t as r,n as t};

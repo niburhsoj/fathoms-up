@@ -1,0 +1,1 @@
+var e=[`shelf`,`kelpwood`,`pans`,`smokers`,`abyss`],t=[`base`,`rough`,`lush`,`bare`,`paved`,`plated`,`liquid`,`deep`],n=new Set([`liquid`,`deep`]),r=new Set([`deep`]),i={headquarters:{width:4,height:3},salt:{width:2,height:1},upfall:{width:4,height:2}};export{e as a,t as i,r as n,i as r,n as t};

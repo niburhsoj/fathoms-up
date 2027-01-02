@@ -1,0 +1,1 @@
+var e=()=>[...crypto.getRandomValues(new Uint8Array(12))].map(e=>(e%36).toString(36)).join(``),t=({edition:e,when:t=0})=>e??`w${t.toString(36)}`,n=e=>`${e}r`;export{e as n,n as r,t};

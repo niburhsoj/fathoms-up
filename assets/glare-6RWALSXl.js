@@ -1,0 +1,1 @@
+import{t}from"./_vigilBuildings-DjYioVNS.js";var e={perform(e){t.perform(e),e.flags&25&&(e.aim=.25),e.facing+=Math.round((e.aim-e.facing)*3)/3}};export{e as default};

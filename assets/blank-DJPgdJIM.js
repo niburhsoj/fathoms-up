@@ -1,0 +1,1 @@
+import{i}from"./types-dffg53EQ.js";var t=t=>i.indexOf(t);function n(i,t,n,r){let e=t*n;return{format:1,id:i,name:``,author:``,description:``,tileset:r,width:t,height:n,level:new Uint8Array(e),ground:new Uint8Array(e),marks:new Uint8Array(e),slots:[],starts:[],deposits:[],doodads:[],placed:[],regions:[],triggers:[]}}export{t as n,n as t};

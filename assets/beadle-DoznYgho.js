@@ -1,0 +1,1 @@
+var e={perform(e){e.facing+=(e.seed-.5)*.07,e.act===`walk`&&e.speed>3.7&&(e.clip=`charge`)}};export{e as default};

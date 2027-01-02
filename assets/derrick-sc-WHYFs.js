@@ -1,0 +1,1 @@
+var e=new Uint8Array(4096),t=.6,n={perform(t){(t.act===`attack`||t.act===`windup`)&&e[t.id&4095]&&(t.clip=`attack.up`)},attend(n,r,i,a){if(n.act!==`attack`&&n.act!==`windup`)return;let o=a.find(n.target);o&&(e[n.id&4095]=+(o.height-o.ground>t))}};export{n as default};

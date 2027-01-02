@@ -1,0 +1,1 @@
+var e={perform(e){e.act===`idle`&&e.flags&2&&(e.clip=e.acting<.7?`dig`:`buried`)}};export{e as default};

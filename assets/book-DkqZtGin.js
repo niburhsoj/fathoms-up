@@ -1,0 +1,1 @@
+import{n}from"./edition-CsD2a-kj.js";var t=`cloud`,e=(e=n())=>({id:t,tie:``,device:e,mark:``,bonds:{},unreadable:[],evenAt:0,hasBeenTold:!1}),r=n=>n.read(`desk`,t);async function i(n,r){let i=e();return await n.change(`desk`,t,n=>i={...i,...n,...r}),i}export{r as n,i as t};

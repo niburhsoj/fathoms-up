@@ -1,0 +1,1 @@
+var e={perform(e){let t=!!(e.flags&128);if(!t&&!(e.flags&64)||e.act!==`carry`&&e.act!==`walk`&&e.act!==`idle`)return;let n=e.speed>.12?`carry`:`hold`;e.clip=t?`${n}.lift`:n}};export{e as default};

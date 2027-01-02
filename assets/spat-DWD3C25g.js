@@ -1,0 +1,1 @@
+var e={perform(e){e.progress!==0&&(e.clip=`hatch`,e.acting=e.progress*6)}};export{e as default};

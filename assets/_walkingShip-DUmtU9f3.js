@@ -1,0 +1,1 @@
+var e={perform(e){e.act===`rise`||e.act===`set`&&e.acting<2||(e.flags&8192?e.clip=e.act===`walk`&&e.speed>.03?`walk`:`standing`:(e.act===`idle`||e.act===`set`)&&(e.clip=`idle`))}};export{e as t};

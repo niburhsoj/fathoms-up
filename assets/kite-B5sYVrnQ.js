@@ -1,0 +1,1 @@
+import{t}from"./banking-KYK8gvak.js";var e=t();export{e as default};
